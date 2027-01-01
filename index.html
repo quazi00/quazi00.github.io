@@ -13,6 +13,7 @@
     <meta property="og:image:width" content="120" />
 <meta property="og:image:height" content="90" />
     <meta name="theme-color" content="#1e1e1e">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
         
@@ -161,8 +162,14 @@
         }
 
         .link-icon {
-            font-size: 16px;
+            font-size: 18px;
+            width: 20px;
+            text-align: center;
         }
+        .fa-signal-messenger { color: #3a76f0; }
+        .fa-github { color: #ffffff; }
+        .fa-discord { color: #5865f2; }
+        .fa-steam { color: #66c0f4; }
 
         .additional-links {
             margin-top: 16px;
@@ -234,22 +241,22 @@
 
         <div class="links">
             <a href="https://signal.me/#eu/mpKa3ZQ62brqVi4YdJzD0nZ8dj2KSKRNszQ1qmch2FmqWmJuM4dK05W3xqLQzI7B" class="link-btn" target="_blank">
-                <span class="link-icon">🔒</span>
+                <i class="fa-brands fa-signal-messenger link-icon" aria-hidden="true"></i>
                 <span>Signal</span>
             </a>
 
             <a href="https://www.github.com/quazi00" class="link-btn" target="_blank">
-                <span class="link-icon">🔗</span>
+                <i class="fa-brands fa-github link-icon" aria-hidden="true"></i>
                 <span>GitHub</span>
             </a>
 
             <a href="discord://-/users/261935450481098753" class="link-btn">
-                <span class="link-icon">💬</span>
+                <i class="fa-brands fa-discord link-icon" aria-hidden="true"></i>
                 <span>Discord</span>
             </a>
 
             <a href="https://steamcommunity.com/profiles/76561198840313938/myworkshopfiles/" class="link-btn" target="_blank">
-                <span class="link-icon">🎨</span>
+                <i class="fa-brands fa-steam link-icon" aria-hidden="true"></i>
                 <span>Steam Workshop</span>
             </a>
         </div>
