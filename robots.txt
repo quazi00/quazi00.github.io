@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://qu4z1.xyz/sitemap.xml
+Sitemap: https://www.qu4z1.com/sitemap.xml
